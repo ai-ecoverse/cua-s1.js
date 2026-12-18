@@ -41,7 +41,7 @@
     "node": ">=20.9"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "7.0.0",
+    "@semantic-release/changelog": "8.0.0",
     "@semantic-release/git": "11.0.1",
     "@types/node": "26.6.2",
     "onnxruntime-common": "1.30.0",
